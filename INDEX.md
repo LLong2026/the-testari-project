@@ -1,0 +1,21 @@
+# Published records
+
+Every entry is a Zenodo record. The DOI resolves to the record; the record holds the document.
+
+| date | title | DOI |
+|---|---|---|
+| 2026-11-29 | Bounded delegation: how a runtime acts without holding the keys | 10.5281/zenodo.24666332 |
+| 2026-12-01 | The gate does not know who wrote it | 10.5281/zenodo.24709218 |
+| 2026-12-02 | The other side of tokenization: what anchoring proves, what custody proves | 10.5281/zenodo.24756791 |
+| 2026-12-02 | The other side of tokenization, part two: what the hash could always do | 10.5281/zenodo.24758447 |
+| 2026-12-03 | The layer that decides: what a deterministic runtime makes reproducible | 10.5281/zenodo.24802700 |
+| 2026-12-04 | The gate that refuses: what is live, what it has survived, and what it still cannot say | 10.5281/zenodo.24846399 |
+| 2026-12-04 | The Testari Project: what it took to build a gate that can be checked | 10.5281/zenodo.24846537 |
+| 2026-12-05 | Chunked record enumeration: how an agent checks a record byte for byte | 10.5281/zenodo.24888079 |
+| 2026-12-08 | Amendment: the seats are separate, and what separation buys | 10.5281/zenodo.24991493 |
+| 2026-12-11 | The model proposes, the gate decides: dispatch-layer authorization and its receipts | 10.5281/zenodo.25101848 |
+
+Resolution: `https://doi.org/<DOI>`.
+
+A DOI names a document, not a repository. If a paper is corrected, the correction is a new
+version of that record, and the DOI above continues to resolve to the newest version of it.
