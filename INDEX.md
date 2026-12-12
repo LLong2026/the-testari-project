@@ -14,6 +14,7 @@ Every entry is a Zenodo record. The DOI resolves to the record; the record holds
 | 2026-12-05 | Chunked record enumeration: how an agent checks a record byte for byte | 10.5281/zenodo.24888079 |
 | 2026-12-08 | Amendment: the seats are separate, and what separation buys | 10.5281/zenodo.24991493 |
 | 2026-12-11 | The model proposes, the gate decides: dispatch-layer authorization and its receipts | 10.5281/zenodo.25101848 |
+| 2026-12-11 | A single core, four directions: deterministic decisions for claims, actions, inbound content and quorum signatures | 10.5281/zenodo.25108975 |
 
 Resolution: `https://doi.org/<DOI>`.
 
