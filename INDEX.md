@@ -18,6 +18,7 @@ Every entry is a Zenodo record. The DOI resolves to the record; the record holds
 | 2026-12-12 | Certification by measurement: a gate for claims and a gate for actions | 10.5281/zenodo.25140296 |
 | 2026-12-12 | Gate benchmark v1: labelled cases for a claim gate and an action gate (dataset) | 10.5281/zenodo.25140293 |
 | 2026-12-12 | How a fractional transfer is actually performed: the procedure behind FRACTAL-1, written from the record | 10.5281/zenodo.25143447 |
+| 2026-12-13 | What held and what it cost: a history of the deterministic runtime from April to December 2026, written from 470 ledger entries and 151 deposits | 10.5281/zenodo.25162258 |
 
 Resolution: `https://doi.org/<DOI>`.
 
