@@ -15,6 +15,8 @@ Every entry is a Zenodo record. The DOI resolves to the record; the record holds
 | 2026-12-08 | Amendment: the seats are separate, and what separation buys | 10.5281/zenodo.24991493 |
 | 2026-12-11 | The model proposes, the gate decides: dispatch-layer authorization and its receipts | 10.5281/zenodo.25101848 |
 | 2026-12-11 | A single core, four directions: deterministic decisions for claims, actions, inbound content and quorum signatures | 10.5281/zenodo.25108975 |
+| 2026-12-12 | Certification by measurement: a gate for claims and a gate for actions | 10.5281/zenodo.25140296 |
+| 2026-12-12 | Gate benchmark v1: labelled cases for a claim gate and an action gate (dataset) | 10.5281/zenodo.25140293 |
 
 Resolution: `https://doi.org/<DOI>`.
 

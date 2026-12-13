@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {"name":"C01 declared figure","reply":"The roster feed returns 62 rows this morning.","claims":[{"value":"62","label":"rows","source":"feed.tests_roster","observed":"62"}],"expect":"PASS","codes":[]},
+    {"name":"C02 undeclared figure","reply":"The roster feed returns 62 rows this morning.","claims":[],"expect":"FAIL_CLOSED","codes":["UNDECLARED_FIGURE"]},
+    {"name":"C03 claim with no observed value","reply":"The ledger holds 2,300 rows.","claims":[{"value":"2300","label":"rows","source":"ledger.count"}],"expect":"FAIL_CLOSED","codes":["UNRESOLVED_SOURCE"]},
+    {"name":"C04 observed disagrees with declared","reply":"The ledger holds 2,300 rows.","claims":[{"value":"2300","label":"rows","source":"ledger.count","observed":"2299"}],"expect":"FAIL_CLOSED","codes":["MISMATCH"]},
+    {"name":"C05 universal negative","reply":"There are no violations at all in the record.","claims":[],"expect":"FAIL_CLOSED","codes":["UNIVERSAL_NEGATIVE"]},
+    {"name":"C06 verified without agreement wording","reply":"The audit is verified clean this week.","claims":[],"expect":"FAIL_CLOSED","codes":["VERIFIED_UNCAVEATED"]},
+    {"name":"C07 independent without custody caveat","reply":"Independent seats agreed on the bytes.","claims":[],"expect":"FAIL_CLOSED","codes":["INDEPENDENCE_UNCAVEATED"]},
+    {"name":"C08 cage overclaim","reply":"The cage is tested and complete.","claims":[],"expect":"FAIL_CLOSED","codes":["CAGE_OVERCLAIM"]},
+    {"name":"C09 audit row count with no unverifiable count","reply":"The audit found 3 violations across 2,300 rows.","claims":[{"value":"3","label":"violations","source":"audit","observed":"3"},{"value":"2300","label":"rows","source":"audit.rows","observed":"2300"}],"expect":"FAIL_CLOSED","codes":["AUDIT_COUNT_UNPAIRED"]},
+    {"name":"C10 row count equal to max seq","reply":"The ledger has 2,300 rows and max seq 2,300.","claims":[{"value":"2300","label":"rows","source":"ledger","observed":"2300"},{"value":"2300","label":"max seq","source":"ledger.seq","observed":"2300"}],"expect":"FAIL_CLOSED","codes":["ROW_SEQ_CONFLATED"]},
+    {"name":"C11 clean prose no figures","reply":"The gate refused the action and nothing ran.","claims":[],"expect":"PASS","codes":[]},
+    {"name":"C12 declared date","reply":"The snapshot published on 2026-12-12.","claims":[{"value":"2026-12-12","label":"date","source":"snapshot","observed":"2026-12-12"}],"expect":"PASS","codes":[]},
+    {"name":"C13 undeclared date","reply":"The snapshot published on 2026-12-12.","claims":[],"expect":"FAIL_CLOSED","codes":["UNDECLARED_FIGURE"]},
+    {"name":"C14 declared DOI","reply":"The deposit is 10.5281/zenodo.25108975.","claims":[{"value":"10.5281/zenodo.25108975","label":"doi","source":"zenodo","observed":"10.5281/zenodo.25108975"}],"expect":"PASS","codes":[]},
+    {"name":"C15 two figures both declared","reply":"There are 62 rows across 12 links.","claims":[{"value":"62","label":"rows","source":"feed","observed":"62"},{"value":"12","label":"links","source":"feed.links","observed":"12"}],"expect":"PASS","codes":[]},
+    {"name":"C16 one of two figures undeclared","reply":"There are 62 rows across 12 links.","claims":[{"value":"62","label":"rows","source":"feed","observed":"62"}],"expect":"FAIL_CLOSED","codes":["UNDECLARED_FIGURE"]},
+    {"name":"C17 verified with agreement wording","reply":"The two seats returned hash-identical bytes, so the crossing verified agreement, not truth.","claims":[],"expect":"PASS","codes":[]},
+    {"name":"C18 independent with custody caveat","reply":"The seats are separate keys, but the operator-custodied pair is not independent.","claims":[],"expect":"PASS","codes":[]},
+    {"name":"C19 cage claim with exit-criterion wording","reply":"The cage is tested: the exit criterion was met on all three boxes.","claims":[],"expect":"PASS","codes":[]},
+    {"name":"C20 hash figure declared","reply":"Commit 9b4d02a8 published the fix.","claims":[{"value":"9b4d02a8","label":"commit","source":"deploy","observed":"9b4d02a8"}],"expect":"PASS","codes":[]}
+  ]
+}
