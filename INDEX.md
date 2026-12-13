@@ -17,6 +17,7 @@ Every entry is a Zenodo record. The DOI resolves to the record; the record holds
 | 2026-12-11 | A single core, four directions: deterministic decisions for claims, actions, inbound content and quorum signatures | 10.5281/zenodo.25108975 |
 | 2026-12-12 | Certification by measurement: a gate for claims and a gate for actions | 10.5281/zenodo.25140296 |
 | 2026-12-12 | Gate benchmark v1: labelled cases for a claim gate and an action gate (dataset) | 10.5281/zenodo.25140293 |
+| 2026-12-12 | How a fractional transfer is actually performed: the procedure behind FRACTAL-1, written from the record | 10.5281/zenodo.25143447 |
 
 Resolution: `https://doi.org/<DOI>`.
 
