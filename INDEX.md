@@ -19,8 +19,13 @@ Every entry is a Zenodo record. The DOI resolves to the record; the record holds
 | 2026-12-12 | Gate benchmark v1: labelled cases for a claim gate and an action gate (dataset) | 10.5281/zenodo.25140293 |
 | 2026-12-12 | How a fractional transfer is actually performed: the procedure behind FRACTAL-1, written from the record | 10.5281/zenodo.25143447 |
 | 2026-12-13 | What held and what it cost: a history of the deterministic runtime from April to December 2026, written from 470 ledger entries and 151 deposits | 10.5281/zenodo.25162258 |
+| 2026-12-23 | Gate benchmark v1.1: the same 45 labelled cases, with the certificate's measured caller scope added (dataset version) | 10.5281/zenodo.25589044 |
 
 Resolution: `https://doi.org/<DOI>`.
 
 A DOI names a document, not a repository. If a paper is corrected, the correction is a new
 version of that record, and the DOI above continues to resolve to the newest version of it.
+
+That holds for a concept DOI. The version DOIs in the table are pinned to the version they were
+minted for: 10.5281/zenodo.25140293 is version 1.0 of the benchmark dataset and 10.5281/zenodo.25589044
+is version 1.1, and both share concept DOI 10.5281/zenodo.25140292, which resolves to the newest.
