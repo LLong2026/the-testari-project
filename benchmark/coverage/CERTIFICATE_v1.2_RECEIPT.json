@@ -1,0 +1,29 @@
+{
+  "certificate": "v1.2, coverage rule",
+  "issued": "2026-12-25",
+  "verdict": "PASS",
+  "self_adjudicated": true,
+  "certificate_sha256": "78957eb07d6de5d343927cad60b577883127f840e297f6e0173b6bbc0416207e",
+  "rule": "gate-prose/2",
+  "published_commit": "6fd12902f8be16e456e4bbdd858f713603adaacf",
+  "evidence": {
+    "claimsLayer.ts": "713c5b8012ce82fbe1694035d408a985497d79b73516ea592bae6b262336fe2c",
+    "chatGateChecks.ts": "365d33d55b71e6949f9f1bfb6bb4795d48bd1842337c53c0aa03cd88403f5d9d",
+    "corpus.jsonl": "29c7b6bdfd5e96ced5f2d35cc23db7a446cc2088d5ca1bf45cc49d111f2c641c",
+    "PREREGISTRATION.md": "d25e1f8ade70ad23b297e03ecf21257119fe014eff6f85fa00ddef7f83815168",
+    "results.json": "eef94c213ec23cb75419f44c9c78f2883e7f219a826d0dc01ceb702e5240a0b4",
+    "regression.ts": "d394b885c17d18b7e37e7d1b37f7a6b480c84b00944bbb0e588f955ef7a1ed1c"
+  },
+  "open_second_key": [
+    "bare year 2026",
+    "chapter and lesson numbers",
+    "inline code"
+  ],
+  "not_certified": [
+    "live-model replies",
+    "claimGate coverage/1 action",
+    "truth layers",
+    "rendered receipt line",
+    "deployed endpoint exercise"
+  ]
+}

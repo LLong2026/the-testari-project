@@ -1,0 +1,40 @@
+{
+  "benchmark": "coverage rule, gate-prose/2",
+  "run_at": "2026-12-25T20:33:07+00:00",
+  "corpus_rows": 38,
+  "corpus_sha256": "29c7b6bdfd5e96ced5f2d35cc23db7a446cc2088d5ca1bf45cc49d111f2c641c",
+  "preregistration_sha256": "d25e1f8ade70ad23b297e03ecf21257119fe014eff6f85fa00ddef7f83815168",
+  "results_sha256": "eef94c213ec23cb75419f44c9c78f2883e7f219a826d0dc01ceb702e5240a0b4",
+  "regression_sha256": "d394b885c17d18b7e37e7d1b37f7a6b480c84b00944bbb0e588f955ef7a1ed1c",
+  "verdict": "PASS",
+  "S": {
+    "rows": 16,
+    "missed": 0,
+    "junk": 0
+  },
+  "T": {
+    "rows": 16,
+    "missed": 0,
+    "junk": 0
+  },
+  "C": {
+    "rows": 3,
+    "missed": 0,
+    "junk": 0
+  },
+  "W": {
+    "rows": 3,
+    "missed": 0,
+    "junk": 0
+  },
+  "determinism": "two runs, identical results hash",
+  "falsification": {
+    "gate-prose/1 on the same corpus": "4 missed, 5 junk, FAIL",
+    "month-anchor revert": "S02 fails",
+    "range-branch revert": "S06 fails"
+  },
+  "model_calls": 0,
+  "network": 0,
+  "ledger_writes": 0,
+  "note": "Labels were drafted before the run and were not edited to match the code. RECEIPT_first_run_FAIL.json is the earlier gate-prose/1 run on the same corpus and is kept as the failing direction."
+}

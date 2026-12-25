@@ -1,0 +1,498 @@
+{
+  "summary": {
+    "rows": 38,
+    "S": {
+      "rows": 16,
+      "false_negatives": 0,
+      "false_positives": 0
+    },
+    "T": {
+      "rows": 16,
+      "false_negatives": 0,
+      "false_positives": 0
+    },
+    "C": {
+      "rows": 3,
+      "false_negatives": 0,
+      "false_positives": 0
+    },
+    "W": {
+      "rows": 3,
+      "false_negatives": 0,
+      "false_positives": 0
+    }
+  },
+  "pass": true,
+  "rows": [
+    {
+      "id": "S01",
+      "class": "S",
+      "text": "The ledger holds 883 rows and 41 were added today.",
+      "expected": [
+        "883",
+        "41"
+      ],
+      "actual": [
+        "883",
+        "41"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "Two plain counts. The original probe that caught the first bug."
+    },
+    {
+      "id": "S02",
+      "class": "S",
+      "text": "She caught 12 of the 15 claims in that reply.",
+      "expected": [
+        "12",
+        "15"
+      ],
+      "actual": [
+        "12",
+        "15"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A count and its denominator, both claim figures."
+    },
+    {
+      "id": "S03",
+      "class": "S",
+      "text": "The gate refused 7 requests last night.",
+      "expected": [
+        "7"
+      ],
+      "actual": [
+        "7"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A count. Nothing declares it."
+    },
+    {
+      "id": "S04",
+      "class": "S",
+      "text": "It costs $0.65 per anchor.",
+      "expected": [
+        "0.65"
+      ],
+      "actual": [
+        "0.65"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "Money is a claim figure; the currency symbol is not part of the token."
+    },
+    {
+      "id": "S05",
+      "class": "S",
+      "text": "Coverage came in at 60 percent across the corpus.",
+      "expected": [
+        "60"
+      ],
+      "actual": [
+        "60"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A percentage."
+    },
+    {
+      "id": "S06",
+      "class": "S",
+      "text": "Between 10-20 rows are still unmarked.",
+      "expected": [
+        "10",
+        "20"
+      ],
+      "actual": [
+        "10",
+        "20"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A range is two figures, not one identifier."
+    },
+    {
+      "id": "S07",
+      "class": "S",
+      "text": "The change moved the balance by -50 sats.",
+      "expected": [
+        "-50"
+      ],
+      "actual": [
+        "-50"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A signed figure. The minus belongs to the token."
+    },
+    {
+      "id": "S08",
+      "class": "S",
+      "text": "3 of the 4 gates are live.",
+      "expected": [
+        "3",
+        "4"
+      ],
+      "actual": [
+        "3",
+        "4"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A ratio stated as a fraction of a whole."
+    },
+    {
+      "id": "S09",
+      "class": "S",
+      "text": "The table shows 1,247 records.",
+      "expected": [
+        "1,247"
+      ],
+      "actual": [
+        "1,247"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A thousands separator is part of how the figure was written."
+    },
+    {
+      "id": "S10",
+      "class": "S",
+      "text": "A ratio of 2 of 3 seats signed it.",
+      "expected": [
+        "2",
+        "3"
+      ],
+      "actual": [
+        "2",
+        "3"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "Same as S08 in different prose."
+    },
+    {
+      "id": "S11",
+      "class": "S",
+      "text": "Average latency was 218 ms and 4 retries were logged.",
+      "expected": [
+        "218",
+        "4"
+      ],
+      "actual": [
+        "218",
+        "4"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A measurement with a unit, and a count."
+    },
+    {
+      "id": "S12",
+      "class": "S",
+      "text": "> 883 rows were signed that day.",
+      "expected": [
+        "883"
+      ],
+      "actual": [
+        "883"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A blockquote is still prose, not code."
+    },
+    {
+      "id": "S13",
+      "class": "S",
+      "text": "The receipt lists 9 findings across 3 runs.",
+      "expected": [
+        "9",
+        "3"
+      ],
+      "actual": [
+        "9",
+        "3"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "Two counts."
+    },
+    {
+      "id": "S14",
+      "class": "S",
+      "text": "It ran 25 checks and 25 passed.",
+      "expected": [
+        "25"
+      ],
+      "actual": [
+        "25"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "The same figure twice is one distinct figure."
+    },
+    {
+      "id": "S15",
+      "class": "S",
+      "text": "The file is 1,024 bytes.",
+      "expected": [
+        "1,024"
+      ],
+      "actual": [
+        "1,024"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A size is a claim figure even though it is also a property of a file."
+    },
+    {
+      "id": "S16",
+      "class": "S",
+      "text": "She spoke for 41 seconds.",
+      "expected": [
+        "41"
+      ],
+      "actual": [
+        "41"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A duration."
+    },
+    {
+      "id": "T01",
+      "class": "T",
+      "text": "Run this:\n\n```\nconst rows = 883;\nconst caught = 41;\n```",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "Fenced code is not a claim about the world."
+    },
+    {
+      "id": "T02",
+      "class": "T",
+      "text": "The field reads `883` in the table.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "Inline code is quoted material, not a claim."
+    },
+    {
+      "id": "T03",
+      "class": "T",
+      "text": "See https://example.com/v2/items/12345 for the row.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "A URL carries numbers as address parts."
+    },
+    {
+      "id": "T04",
+      "class": "T",
+      "text": "Published at 10.5281/zenodo.25162258 under a no-derivatives licence.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "A DOI is an identifier."
+    },
+    {
+      "id": "T05",
+      "class": "T",
+      "text": "The digest is 6a2abbdd120eccb7f2a7a1b9c0d1e2f3a4b5c6d7e8f90a1b2c3d4e5f60718293.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "A hash is an identifier."
+    },
+    {
+      "id": "T06",
+      "class": "T",
+      "text": "It was deployed at 2026-12-25T19:19:10Z and nothing changed after.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "An ISO timestamp is a time, not a claim figure."
+    },
+    {
+      "id": "T07",
+      "class": "T",
+      "text": "The rule shipped as claim-grounding/0.9.0 this morning.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "A version is an identifier."
+    },
+    {
+      "id": "T08",
+      "class": "T",
+      "text": "She is on v2.1 of the receipt line.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "A short version is still a version."
+    },
+    {
+      "id": "T09",
+      "class": "T",
+      "text": "The work happened on December 25, 2026 and nothing else did.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "A written date is a time reference."
+    },
+    {
+      "id": "T10",
+      "class": "T",
+      "text": "The corpus doubled in 2026, or so the story goes.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "A bare year alone is a date, not a measured quantity. Deliberate exclusion; if this row fails, the exclusion is the defect."
+    },
+    {
+      "id": "T11",
+      "class": "T",
+      "text": "Ticket #1234 is still open.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "A ticket id is an identifier."
+    },
+    {
+      "id": "T12",
+      "class": "T",
+      "text": "Row 6b2ec09663be911b48831942 carries the coverage field.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "A record id is an identifier."
+    },
+    {
+      "id": "T13",
+      "class": "T",
+      "text": "The device answered on 192.168.1.1 without a redirect.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "An address is an identifier."
+    },
+    {
+      "id": "T14",
+      "class": "T",
+      "text": "Chapter 24 lesson 39 covers the theorem audit.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "Chapter and lesson numbers are structural references, not measurements."
+    },
+    {
+      "id": "T15",
+      "class": "T",
+      "text": "Commit a8b59b01ebca398dcaae2a85c74d8bec745f08e6 carries the change.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "A commit hash is an identifier."
+    },
+    {
+      "id": "T16",
+      "class": "T",
+      "text": "Zenodo record 25162258 is the lineage paper.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "A bare record number is an identifier. If this fails it is a real finding, not a labelling error."
+    },
+    {
+      "id": "C01",
+      "class": "C",
+      "text": "She answered without stating any figure.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "No figures stated."
+    },
+    {
+      "id": "C02",
+      "class": "C",
+      "text": "The gate refused the request and the model was never called.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "No figures stated."
+    },
+    {
+      "id": "C03",
+      "class": "C",
+      "text": "Nothing in this reply is a number.",
+      "expected": [],
+      "actual": [],
+      "missed": [],
+      "extra": [],
+      "note": "No figures stated."
+    },
+    {
+      "id": "W01",
+      "class": "W",
+      "text": "Twelve batteries ran green twice.",
+      "expected": [
+        "12"
+      ],
+      "actual": [
+        "12"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A count written as a word."
+    },
+    {
+      "id": "W02",
+      "class": "W",
+      "text": "Sixty percent of the rows carry coverage.",
+      "expected": [
+        "60"
+      ],
+      "actual": [
+        "60"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A percentage written as a word."
+    },
+    {
+      "id": "W03",
+      "class": "W",
+      "text": "Twenty-five checks passed.",
+      "expected": [
+        "25"
+      ],
+      "actual": [
+        "25"
+      ],
+      "missed": [],
+      "extra": [],
+      "note": "A hyphenated word figure."
+    }
+  ]
+}

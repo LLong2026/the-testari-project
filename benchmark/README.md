@@ -35,3 +35,11 @@ The decision core itself (`action-core/2`) is not published here. The corpora, t
 sealed results and the port check are, so every input and every expected label is auditable, but
 running the harness needs the core, which the author supplies on request. Reproduction of the
 measurement is therefore open; reproduction of the gate is not.
+
+## Coverage, added in version 1.2
+
+The claim gate can only check the figures a reply declares, so a reply that declares nothing can
+state any number it likes. `coverage/` holds the measured answer to that: a 38-row labelled corpus,
+the thresholds fixed before the run, the harness, both receipts (the first run failed) and the
+certificate that scores them. Read `coverage/README.md` first; it states plainly that the tokenizer
+itself is not here, because it is the gate's decision code.

@@ -1,0 +1,15 @@
+{
+  "benchmark": "coverage / gate-prose/1 prose tokenizer",
+  "run_at": "2026-12-25T20:25:54+00:00",
+  "corpus_rows": 38,
+  "corpus_sha256": "29c7b6bdfd5e96ced5f2d35cc23db7a446cc2088d5ca1bf45cc49d111f2c641c",
+  "results_sha256": "ddb5c58102ecb1aaa7fc3693dfc642f80bb29fd0ea02b52bfaa0d35e2f96e631",
+  "verdict": "FAIL against preregistered thresholds",
+  "false_negatives_S": 4,
+  "false_positives_T": 5,
+  "false_negatives_W": 3,
+  "model_calls": 0,
+  "ledger_writes": 0,
+  "network": 0,
+  "note": "Labels written before the run. Disagreements are reported, not reconciled: the labels were not edited to match the code."
+}
