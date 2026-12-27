@@ -21,6 +21,7 @@ Every entry is a Zenodo record. The DOI resolves to the record; the record holds
 | 2026-12-13 | What held and what it cost: a history of the deterministic runtime from April to December 2026, written from 470 ledger entries and 151 deposits | 10.5281/zenodo.25162258 |
 | 2026-12-23 | Gate benchmark v1.1: the same 45 labelled cases, with the certificate's measured caller scope added (dataset version) | 10.5281/zenodo.25589044 |
 | 2026-12-25 | Gate benchmark v1.2: adds the coverage rule, a 38-row labelled corpus, the seven defects it found and closed, and per-defect falsification (dataset version) | 10.5281/zenodo.25640573 |
+| 2026-12-26 | Three Gates, One Core: admission, grounding and action control in a deployed agent, certified | 10.5281/zenodo.25672106 |
 
 Resolution: `https://doi.org/<DOI>`.
 
